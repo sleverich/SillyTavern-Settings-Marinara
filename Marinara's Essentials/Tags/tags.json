@@ -1,0 +1,191 @@
+{
+  "tags": [
+    {
+      "id": "5d23b360-9273-41de-b462-7f0e75aab03c",
+      "name": "Narrator",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "color": "rgba(255, 199, 0, 0.5)",
+      "color2": "",
+      "create_date": 1742323760814
+    },
+    {
+      "id": "d5ee9375-a85b-4f6c-8c96-aa94473b6818",
+      "name": "First Person",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "is_hidden_on_character_card": false,
+      "color": "rgba(0, 77, 128, 0.5)",
+      "color2": "",
+      "create_date": 1750857046917
+    },
+    {
+      "id": "c1fd4ce7-8cf5-480d-ada3-030a0ca83aa5",
+      "name": "Roleplay ",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "is_hidden_on_character_card": false,
+      "color": "rgba(128, 0, 26, 0.5)",
+      "color2": "",
+      "create_date": 1753889827752
+    },
+    {
+      "id": "f4126ee7-646d-4180-9e03-772cd97c002d",
+      "name": "Third Person",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "is_hidden_on_character_card": false,
+      "color": "rgba(0, 77, 128, 0.5)",
+      "color2": "",
+      "create_date": 1755198985098
+    },
+    {
+      "id": "f4243a98-7be5-4767-ac06-a8d3ff12262c",
+      "name": "Second Person",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "is_hidden_on_character_card": false,
+      "color": "rgba(0, 77, 128, 0.5)",
+      "color2": "",
+      "create_date": 1759185817017
+    },
+    {
+      "id": "444a0f05-001e-47d0-8854-bc3a1dea48f1",
+      "name": "Writer",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "is_hidden_on_character_card": false,
+      "color": "rgba(128, 0, 26, 0.5)",
+      "color2": "",
+      "create_date": 1761324197752
+    },
+    {
+      "id": "a05346a0-07d8-4214-b5f0-e1f8c6f71989",
+      "name": "Past Tense",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "is_hidden_on_character_card": false,
+      "color": "rgba(76, 0, 128, 0.5)",
+      "color2": "",
+      "create_date": 1761324229846
+    },
+    {
+      "id": "59994c38-9580-46e8-8e67-09d6e8923245",
+      "name": "Omniscient",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "is_hidden_on_character_card": false,
+      "color": "rgba(0, 128, 26, 0.5)",
+      "color2": "",
+      "create_date": 1761324273310
+    },
+    {
+      "id": "8cea4bb4-ddfa-4281-a077-94445f00f1dd",
+      "name": "Flexible Response",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "is_hidden_on_character_card": false,
+      "color": "rgba(128, 128, 0, 0.5)",
+      "color2": "",
+      "create_date": 1761324293403
+    },
+    {
+      "id": "44c9d9fa-b277-47ad-ad25-4b560bd523b8",
+      "name": "Game Master",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "is_hidden_on_character_card": false,
+      "color": "rgba(128, 0, 26, 0.5)",
+      "color2": "",
+      "create_date": 1761324433657
+    },
+    {
+      "id": "d43faa88-a8eb-49d6-b69b-74feb1979f8b",
+      "name": "Present Tense",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "is_hidden_on_character_card": false,
+      "color": "rgba(76, 0, 128, 0.5)",
+      "color2": "",
+      "create_date": 1761324845721
+    },
+    {
+      "id": "eb03a6ac-019b-4396-b238-ad6a15887691",
+      "name": "Future Tense",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "is_hidden_on_character_card": false,
+      "color": "rgba(76, 0, 128, 0.5)",
+      "color2": "",
+      "create_date": 1761324862837
+    },
+    {
+      "id": "aa1c89a0-642b-492a-9346-01d41aafc1d1",
+      "name": "Character POV",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "is_hidden_on_character_card": false,
+      "color": "rgba(0, 128, 26, 0.5)",
+      "color2": "",
+      "create_date": 1761324920663
+    },
+    {
+      "id": "814278b2-f4a6-4a5a-a823-91309d80a6d3",
+      "name": "User POV",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "is_hidden_on_character_card": false,
+      "color": "rgba(0, 128, 26, 0.5)",
+      "color2": "",
+      "create_date": 1761324936394
+    },
+    {
+      "id": "b01bd0dd-56bc-407e-93c1-0213c82fc1db",
+      "name": "Short Response",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "is_hidden_on_character_card": false,
+      "color": "rgba(128, 128, 0, 0.5)",
+      "color2": "",
+      "create_date": 1761360814542
+    },
+    {
+      "id": "29f2daba-a4f2-4126-9efb-5c6c015e3ed7",
+      "name": "Moderate Response",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "is_hidden_on_character_card": false,
+      "color": "rgba(128, 128, 0, 0.5)",
+      "color2": "",
+      "create_date": 1761360837679
+    },
+    {
+      "id": "d418ed16-ca80-4032-8379-8bc77f8109ce",
+      "name": "Long Response",
+      "folder_type": "NONE",
+      "filter_state": "UNDEFINED",
+      "sort_order": null,
+      "is_hidden_on_character_card": false,
+      "color": "rgba(128, 128, 0, 0.5)",
+      "color2": "rgba(255, 255, 255, 1)",
+      "create_date": 1761360855833
+    }
+  ],
+  "tag_map": {}
+}
